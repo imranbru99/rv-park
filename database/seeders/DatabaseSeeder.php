@@ -249,5 +249,7 @@ Staff: site status and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
